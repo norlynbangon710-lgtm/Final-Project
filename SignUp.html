@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign In</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #d3d3d3;
+}
+
+/* Back button */
+.back-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: black;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Container */
+.container {
+    width: 500px;
+    margin: 100px auto;
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    color: #2f4bd1;
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-size: 22px;
+    margin: 15px 0 5px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 18px;
+    border: 2px solid #444;
+    background: #eee;
+}
+
+/* Button */
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    font-size: 22px;
+    color: white;
+    background: linear-gradient(to right, #1e3cff, #2f4bd1);
+    border: none;
+    cursor: pointer;
+}
+
+/* Remember + forgot */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.options a {
+    color: #2f4bd1;
+    text-decoration: none;
+}
+
+/* Divider */
+.divider {
+    margin: 40px 0 10px;
+    border-top: 1px solid #444;
+}
+
+/* Signup */
+.signup {
+    text-align: center;
+    font-size: 14px;
+}
+
+.signup a {
+    color: blue;
+    font-weight: bold;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Back Button -->
+<a href="HomePage.html" class="back-btn">←</a>
+
+<div class="container">
+
+    <h1>Sign In</h1>
+
+    <form action="#" method="post">
+
+        <label>Name</label>
+        <input type="text" name="name" placeholder="">
+        
+        <label>Email</label>
+        <input type="text" name="email" placeholder="">
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="">
+
+        <button type="submit">Sign In</button>
+    </form>
+
+    <div class="divider"></div>
+
+    <div class="signup">
+        Don't have an account?
+        <a href="LogIn.html">Log In</a>
+    </div>
+
+</div>
+
+</body>
+</html>

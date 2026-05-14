@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Select Destination</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.bg-img {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Background leaves (optional image) */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url('leaves-bg.png') no-repeat center/cover;
+    opacity: 0.3;
+    z-index: -1;
+}
+
+/* Top back button */
+.back-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: black;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Gallery layout */
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 80px;
+    flex-wrap: wrap;
+}
+
+/* Image container */
+.card {
+    position: relative;
+    width: 230px;
+    height: 230px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* White arrow button (inside images) */
+.arrow {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: white;
+    color: black;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 35px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Title section */
+.text-section {
+    text-align: left;
+    margin: 60px;
+}
+
+.text-section h1 {
+    font-size: 60px;
+    font-weight: 900;
+    margin: 0;
+}
+
+.text-section p {
+    font-size: 30px;
+    color: #1e90ff;
+    margin-top: 10px;
+}
+
+/* Last image position */
+.bottom-right {
+    position: absolute;
+    right: 80px;
+    bottom: 60px;
+}
+</style>
+</head>
+
+<body>
+    <img src="Second Background.jpg" class="bg-img">
+
+<!-- Black back arrow -->
+<a href="HomePage.html" class="back-btn">←</a>
+
+<div class="gallery">
+
+    <!-- First Image -->
+    <div class="card">
+        <img src="bulalakaw-falls.jpg" alt="">
+        <a href="Bulalakaw.html" class="arrow">›</a>
+    </div>
+
+    <!-- Second Image -->
+    <div class="card">
+        <img src="Select Kudal.jpg" alt="">
+        <a href="Kudal.html" class="arrow">›
+        </a>
+    </div>
+
+    <!-- Third Image -->
+    <div class="card">
+         <img src="Tili-Nuang Falls.jpg" alt="">
+        <a href="Falls.html" class="arrow">›
+        </a>
+    </div>
+
+</div>
+
+<div class="text-section">
+    <h1>Select Your<br>Destination</h1>
+    <p>Let your mind Refresh</p>
+</div>
+
+<!-- Fourth Image -->
+<div class="card bottom-right">
+    <img src="Kudlap View Deck.jpg" alt="">
+    <a href="Kudlap.html" class="arrow">›
+    </a>
+</div>
+
+</body>
+</html>
